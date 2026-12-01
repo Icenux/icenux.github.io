@@ -1,0 +1,235 @@
+---
+title: "HandWritten — hand-drawn SVG icons for the web and the Linux desktop | Icenux"
+description: "HandWritten is a hand-drawn style icon set: 270 UI icons for websites, colourable with CSS variables, and a freedesktop icon theme with 764 icons for GNOME, KDE and other Linux desktops."
+permalink: /libraries/hand-written-icons/
+nav: libraries
+og_type: article
+app: hand-written-icons
+next: [wpview, sound]
+---
+{% assign app = site.data.apps | where: "slug", page.app | first %}
+    <section class="app-hero">
+      <div class="container">
+        <a class="back-link" href="/libraries/">← All libraries</a>
+        <div class="app-hero__inner">
+          <div class="app-hero__copy">
+            <span class="app-tag"><span class="app-tag__icon app-tag__icon--handwritten"><svg viewBox="0 0 24 24" aria-hidden="true">{{ app.icon_svg }}</svg></span>Icon set</span>
+            <h1>HandWritten<span class="dot-end">.</span></h1>
+            <p class="lede">Icons that look sketched with a pencil: wobbly lines, overshoots and double strokes.</p>
+            <p class="app-hero__text">270 UI icons for websites and apps, plus a complete icon theme with 764 icons for the Linux desktop. Every icon is generated from code with a fixed seed, so the pencil wobble is reproducible.</p>
+            <div class="app-hero__actions">
+              <a class="btn btn--primary" href="#download">Get the icons <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn--ghost" href="https://github.com/{{ app.repo }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor"/></svg> GitHub</a>
+            </div>
+            <ul class="app-facts">
+              <li><span>Version</span><strong>{{ app.version }}</strong></li>
+              <li><span>UI icons</span><strong>270</strong></li>
+              <li><span>Desktop theme</span><strong>764 icons</strong></li>
+              <li><span>License</span><strong>MIT</strong></li>
+            </ul>
+          </div>
+          <figure class="app-hero__shot">
+            <div class="shot-frame shot-frame--terminal">
+              <div class="shot-frame__bar">
+                <span class="shot-frame__dots"><i></i><i></i><i></i></span>
+                <span class="shot-frame__title">HandWritten — UI icons</span>
+                <span class="shot-frame__badge">{{ app.version }}</span>
+              </div>
+              <img src="/assets/apps/hand-written-icons/ui.webp" alt="A grid of hand-drawn green line icons: arrows, a bell, a calendar, a camera, a cloud, a folder, a heart, a house, a magnifier and many more" width="1400" height="1169">
+            </div>
+            <figcaption>The UI set: 270 icons on a 96 × 96 grid, drawn in one colour and recoloured with CSS.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="kicker">What it does</span>
+            <h2>One hand, two places<span class="dot-end">.</span></h2>
+          </div>
+          <p>The same pencil style for your website and for the whole Linux desktop.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">{{ app.icon_svg }}</svg>
+            </span>
+            <h3>Hand-drawn, reproducible</h3>
+            <p>Lines wobble like a pencil, yet every icon is generated from code with a fixed seed. The build output is identical every time, and the CI checks it.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.5-.8 1.5-1.5 0-.5-.3-.9-.5-1.3-.3-.4-.5-.8-.5-1.2 0-.8.7-1.5 1.5-1.5H16a5 5 0 0 0 5-5c0-3.9-4-7.5-9-7.5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/></svg>
+            </span>
+            <h3>Colours from CSS</h3>
+            <p>Icons draw in <code>currentColor</code>. Set <code>--hw-color</code>, <code>--hw-color-2</code>, <code>--hw-w</code> and <code>--hw-sub-opacity</code> to change colour, thickness and opacity per icon or for the whole site.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+            </span>
+            <h3>Typed and tree-shakable</h3>
+            <p>Import ready-made inline SVG strings, one small module per icon, with types. Only the icons you use end up in your bundle. SVG files and a sprite are included too.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg>
+            </span>
+            <h3>A full desktop theme</h3>
+            <p>A freedesktop icon theme with 764 icons for GNOME, KDE Plasma and other desktops: colour and symbolic variants, scalable SVG and sharp fixed sizes at 16, 22, 24 and 32 px.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v5c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3>Works with strict CSP</h3>
+            <p>The icons contain no inline <code>style</code> attributes, so they work on sites with <code>style-src 'self'</code>. Every icon has <code>aria-hidden</code>; add a label where it carries meaning.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>
+            </span>
+            <h3>Familiar names</h3>
+            <p>UI icons follow the common web names (<code>arrow-left</code>, <code>trash-2</code>, <code>settings</code>), and the desktop theme covers every name of the freedesktop icon naming spec. Only the names are shared, the drawings are original.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-section app-section--why">
+      <div class="container">
+        <div class="why-panel reveal">
+          <div>
+            <span class="kicker">The desktop theme</span>
+            <h2>HandWritten on your desktop<span class="dot-end">.</span></h2>
+          </div>
+          <div class="why-panel__body">
+            <p>Pick <strong>HandWritten</strong> in your appearance settings. Names the theme does not draw fall back to Adwaita, then Breeze, then hicolor, so an app never shows an empty icon.</p>
+            <ul class="check-list check-list--two">
+              <li>764 icons, colour and symbolic</li>
+              <li>Symbolic icons follow the theme colour on GNOME and KDE</li>
+              <li>Fixed 16, 22, 24 and 32 px plus scalable SVG</li>
+              <li>Generic app icons by function, no brand logos</li>
+              <li>Identical drawings are symlinks, so the package stays small</li>
+              <li>Packages for Debian, Ubuntu and Arch</li>
+            </ul>
+          </div>
+        </div>
+        <figure class="app-hero__shot app-hero__shot--center reveal">
+          <div class="shot-frame shot-frame--terminal">
+            <div class="shot-frame__bar">
+              <span class="shot-frame__dots"><i></i><i></i><i></i></span>
+              <span class="shot-frame__title">HandWritten — desktop theme</span>
+              <span class="shot-frame__badge">{{ app.version }}</span>
+            </div>
+            <img src="/assets/apps/hand-written-icons/desktop.webp" alt="Hand-drawn green desktop icons: folders, a trash can, a disk, a magnifier, arrows, battery, wifi, volume, a clock, a gamepad, a globe and a briefcase" width="1100" height="557" loading="lazy" decoding="async">
+          </div>
+          <figcaption>A selection from the desktop theme.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="app-section" id="download">
+      <div class="container">
+        <div class="download-panel reveal">
+          <div class="download-panel__copy">
+            <span class="kicker">Get the icons</span>
+            <h2>Get HandWritten<span class="dot-end">.</span></h2>
+            <p>The finished icons are in the <code>icons/</code> folder of the repository, so no build is needed. For a website, add the package from GitHub; for the Linux desktop, install the theme from the Icenux repository below.</p>
+            <div class="download-actions">
+              <a class="btn btn--primary" href="https://github.com/{{ app.repo }}/archive/{{ app.tag }}.zip" download>Download source ZIP <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn--ghost" href="https://github.com/{{ app.repo }}/releases/latest" target="_blank" rel="noopener">Releases ↗</a>
+            </div>
+            <p class="download-note">The npm package is not on the registry yet. The command is pinned to release <code>{{ app.tag }}</code>.</p>
+          </div>
+          <div class="install-card">
+            <div class="install-card__head">
+              <span>npm · Bun</span>
+              <button class="copy-btn" type="button" data-copy="npm install github:{{ app.repo }}#{{ app.tag }}" aria-label="Copy command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
+            </div>
+            <pre><code>npm install github:{{ app.repo }}#{{ app.tag }}</code></pre>
+            <p class="install-card__foot">Then import the icons you need, as shown below.</p>
+          </div>
+        </div>
+
+        <div class="install-list reveal">
+          <h3 class="install-list__title">Use the UI icons</h3>
+          <div class="install-row">
+            <div class="install-row__head">
+              <span>JavaScript</span>
+              <button class="copy-btn" type="button" data-copy="import { ArrowLeft, Trash2 } from 'hand-written-icons';
+import 'hand-written-icons/style.css';   /* optional: CSS variables */
+
+button.innerHTML = ArrowLeft;" aria-label="Copy command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
+            </div>
+            <pre><code>import { ArrowLeft, Trash2 } from 'hand-written-icons';
+import 'hand-written-icons/style.css';   /* optional: CSS variables */
+
+button.innerHTML = ArrowLeft;</code></pre>
+            <p class="install-row__note">Names are PascalCase of the file name (<code>arrow-left</code> becomes <code>ArrowLeft</code>). The same strings work in React, Svelte and Vue.</p>
+          </div>
+          <div class="install-row">
+            <div class="install-row__head">
+              <span>CSS</span>
+              <button class="copy-btn" type="button" data-copy=":root {
+  --hw-color: #4f46e5;    /* stroke colour */
+  --hw-w: 5;              /* thickness on the 96 grid */
+}
+.danger .icon { --hw-color: #dc2626; }" aria-label="Copy command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
+            </div>
+            <pre><code>:root {
+  --hw-color: #4f46e5;    /* stroke colour */
+  --hw-w: 5;              /* thickness on the 96 grid */
+}
+.danger .icon { --hw-color: #dc2626; }</code></pre>
+            <p class="install-row__note">By default the icons take the text colour of their element. In an <code>&lt;img&gt;</code> neither the colour nor the variables can reach the icon, so use inline <code>&lt;svg&gt;</code> or the sprite.</p>
+          </div>
+        </div>
+
+{% include apt-install.html slug="hand-written-icons" pkg="hand-written-icon-theme" note="Then pick <strong>HandWritten</strong> in your appearance settings. The package depends on <code>hicolor-icon-theme</code>." %}
+
+        <div class="spec-grid reveal">
+          <div class="spec"><span>Latest release</span><strong>{{ app.version }}</strong><small>{{ app.released }}</small></div>
+          <div class="spec"><span>UI set</span><strong>270 icons</strong><small>SVG, sprite, ESM modules</small></div>
+          <div class="spec"><span>Desktop theme</span><strong>764 icons</strong><small>Colour and symbolic</small></div>
+          <div class="spec"><span>License</span><strong>MIT</strong><small>Free to use and modify</small></div>
+        </div>
+
+        <p class="feedback-note reveal">Found a bug or have an idea? <a href="https://github.com/{{ app.repo }}/issues" target="_blank" rel="noopener">Open an issue on GitHub ↗</a></p>
+      </div>
+    </section>
+
+    <section class="app-section">
+      <div class="container">
+        <div class="why-panel reveal">
+          <div>
+            <span class="kicker">Good to know</span>
+            <h2>Known limits<span class="dot-end">.</span></h2>
+          </div>
+          <div class="why-panel__body">
+            <ul class="check-list check-list--two">
+              <li>The desktop colour variant is a single green; symbolic icons follow the theme</li>
+              <li>The grid is 96 × 96, so at 16 px the wobble is barely visible</li>
+              <li>A few dense icons (badges, keyboards) are simplified by hand</li>
+              <li>Desktop app icons of the same kind look identical on purpose</li>
+              <li>The sprite is about 0.6 MB (170 KB gzipped); import single icons if size matters</li>
+              <li>No brand logos: icons for GitHub, YouTube and similar are left out</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-section app-section--next">
+      <div class="container">
+        <div class="app-next reveal">
+          <span class="kicker">Keep exploring</span>
+          <div class="app-next__grid">
+          {% include next-apps.html %}
+          </div>
+        </div>
+      </div>
+    </section>
