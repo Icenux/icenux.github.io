@@ -4,3 +4,6 @@
 - id: apps
   title: Apps
   url: /apps/
+- id: libraries
+  title: Libraries
+  url: /libraries/
