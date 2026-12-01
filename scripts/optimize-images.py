@@ -28,6 +28,7 @@ THUMBS = {
     'sound': 'screenshot',
     'sgc-screensaver': 'screenshot',
     'wpview': 'viewer',
+    'hand-written-icons': 'ui',
 }
 
 
