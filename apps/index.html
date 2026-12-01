@@ -15,7 +15,8 @@ nav: apps
     <section class="page-section">
       <div class="container">
         <div class="apps">
-          {% for app in site.data.apps -%}
+          {% assign apps = site.data.apps | where_exp: "a", "a.section != 'library'" -%}
+          {% for app in apps -%}
           {% include app-card.html app=app i=forloop.index0 %}
           {% endfor -%}
         </div>

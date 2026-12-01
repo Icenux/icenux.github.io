@@ -1,0 +1,29 @@
+---
+title: "Libraries — Icenux"
+description: "Libraries by Icenux: reusable code you add to your own project. Currently wpview, a touch-first photo viewer and editor for React."
+permalink: /libraries/
+nav: libraries
+---
+    <section class="page-head">
+      <div class="container">
+        <span class="kicker">For developers</span>
+        <h1>Code you<br>build on<span class="dot-end">.</span></h1>
+        <p>Reusable building blocks you add to your own project. Each one has a one-page profile with the contract, install instructions and a direct download.</p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="apps">
+          {% assign libs = site.data.apps | where: "section", "library" -%}
+          {% for app in libs -%}
+          {% include app-card.html app=app i=forloop.index0 %}
+          {% endfor -%}
+        </div>
+
+        <div class="apps__note reveal">
+          <span class="apps__note-icon">✦</span>
+          <p><strong>Open source, maintained in the open.</strong> Every library links to its source and a direct download.</p>
+        </div>
+      </div>
+    </section>

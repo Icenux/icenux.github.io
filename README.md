@@ -13,6 +13,8 @@ _data/nav.yml          main menu
 index.html             home            →  /
 apps/index.html        app lineup      →  /apps/
 apps/<slug>.html       app profiles    →  /apps/<slug>/
+libraries/index.html   library lineup  →  /libraries/
+libraries/<slug>.html  library profiles →  /libraries/<slug>/
 404.html               not-found page
 assets/                style.css, main.js, app screenshots
 scripts/update-versions.py   syncs versions from GitHub releases
@@ -24,7 +26,7 @@ Menu, footer, cards and site search are generated, so changing the menu or an ap
 ## Adding an app
 
 1. Add an entry to `_data/apps.yml` (copy an existing one). Put screenshots in `assets/apps/<slug>/`.
-2. Create `apps/<slug>.html` — copy a similar profile and change the front matter (`app: <slug>`, `next: [slug, slug]` for the "Keep exploring" links).
+2. Create `apps/<slug>.html` (a library: add `section: "library"` to the data entry and create `libraries/<slug>.html` with `permalink: /libraries/<slug>/`, `nav: libraries`) — copy a similar profile and change the front matter (`app: <slug>`, `next: [slug, slug]` for the "Keep exploring" links).
 
 The card on `/apps/`, the footer link, the search entries and the version fields all follow from the data file.
 

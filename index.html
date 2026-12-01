@@ -46,7 +46,7 @@ nav: home
 <span class="c-fn">sudo apt</span> install <span class="c-var">repo-doctor</span>
 <span class="c-cursor"></span></code></pre>
               <div class="window__pills">
-                <span class="chip chip--green">● {{ site.data.apps | size }} apps</span>
+                <span class="chip chip--green">● {{ site.data.apps | where_exp: "a", "a.section != 'library'" | size }} apps</span>
                 <span class="chip">Debian · Ubuntu · Mint</span>
                 <span class="chip">Signed</span>
               </div>
