@@ -181,7 +181,8 @@
     shield: '<path d="M12 3 4 6v5c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/>',
     terminal: '<path d="M4 5h16v14H4z"/><path d="m7 9 3 3-3 3M13 15h4"/>',
     stethoscope: '<path d="M5 3v6a5 5 0 0 0 10 0V3"/><path d="M10 14v3a4 4 0 0 0 8 0v-2"/><circle cx="18" cy="12" r="2.5"/>',
-    panel: '<rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 15h18M8 15V9M13 15v3M18 15v-5"/>'
+    panel: '<rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 15h18M8 15V9M13 15v3M18 15v-5"/>',
+    pencil: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>'
   };
 
   var SITE_INDEX = window.SITE_INDEX || [];
