@@ -138,19 +138,19 @@ next: [wpview, sound]
           <div class="download-panel__copy">
             <span class="kicker">Get the icons</span>
             <h2>Get HandWritten<span class="dot-end">.</span></h2>
-            <p>The finished icons are in the <code>icons/</code> folder of the repository, so no build is needed. For a website, add the package from GitHub; for the Linux desktop, install the theme from the Icenux repository below.</p>
+            <p>The finished icons are in the <code>icons/</code> folder of the repository, so no build is needed. For a website, install the package from npm; for the Linux desktop, install the theme from the Icenux repository below.</p>
             <div class="download-actions">
               <a class="btn btn--primary" href="https://github.com/{{ app.repo }}/archive/{{ app.tag }}.zip" download>Download source ZIP <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
               <a class="btn btn--ghost" href="https://github.com/{{ app.repo }}/releases/latest" target="_blank" rel="noopener">Releases ↗</a>
             </div>
-            <p class="download-note">The npm package is not on the registry yet. The command is pinned to release <code>{{ app.tag }}</code>.</p>
+            <p class="download-note">The package on npm is <a href="https://www.npmjs.com/package/hand-written-icons" target="_blank" rel="noopener">hand-written-icons</a>, version {{ app.version }}.</p>
           </div>
           <div class="install-card">
             <div class="install-card__head">
               <span>npm · Bun</span>
-              <button class="copy-btn" type="button" data-copy="npm install github:{{ app.repo }}#{{ app.tag }}" aria-label="Copy command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
+              <button class="copy-btn" type="button" data-copy="npm install hand-written-icons" aria-label="Copy command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
             </div>
-            <pre><code>npm install github:{{ app.repo }}#{{ app.tag }}</code></pre>
+            <pre><code>npm install hand-written-icons</code></pre>
             <p class="install-card__foot">Then import the icons you need, as shown below.</p>
           </div>
         </div>
