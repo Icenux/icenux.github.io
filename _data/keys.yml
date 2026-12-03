@@ -17,9 +17,9 @@ displays:
 scrv:
   fingerprint: "E0B8 3C1F 064A 94CC 10B9  36DD AF95 4553 54F6 1D8A"
   key_file: "scrv.asc"
-sway-desktop-stats:
-  fingerprint: "1CD3 AD5A 2F5E E290 642A  095A D0BB FC95 6E26 47C5"
-  key_file: "sway-desktop-stats.asc"
+swaystat:
+  fingerprint: "TODO: fingerprint of the swaystat signing key"
+  key_file: "swaystat.asc"
 sgc-screensaver:
   fingerprint: "9A97 F6C8 A2EC 7695 9187  4366 B9C5 9E43 05B9 CA8D"
   key_file: "sgc-screensaver.asc"
