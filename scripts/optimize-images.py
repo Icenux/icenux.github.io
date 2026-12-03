@@ -22,7 +22,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'assets', 
 THUMBS = {
     'live-m': 'terminal',
     'repo-doctor': 'triage',
-    'sway-desktop-stats': 'widget',
+    'swaystat': 'widget',
     'ccc': 'conversations',
     'displays': 'screenshot',
     'sound': 'screenshot',
