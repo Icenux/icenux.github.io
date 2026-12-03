@@ -49,26 +49,26 @@
     height: 405
     portrait: false
 
-- slug: "sway-desktop-stats"
-  name: "Sway Desktop Stats"
-  url: "/apps/sway-desktop-stats/"
-  repo: "Icenux/sway_desktop_stats"
-  version: "1.2.0"
-  released: "November 2026"
-  tag: "1.2.0"
+- slug: "swaystat"
+  name: "swaystat"
+  url: "/apps/swaystat/"
+  repo: "Icenux/swaystat"
+  version: "0.0.1"
+  released: "December 2026"
+  tag: "0.0.1"
   platform: "Sway"
   icon: "sway"
   icon_svg: "<path d=\"M4 20h16\"/><rect x=\"5\" y=\"11\" width=\"3\" height=\"7\" rx=\"1\"/><rect x=\"10.5\" y=\"5\" width=\"3\" height=\"13\" rx=\"1\"/><rect x=\"16\" y=\"13\" width=\"3\" height=\"5\" rx=\"1\"/>"
-  tagline: "Conky-style desktop stats for Sway and wlroots that actually stay behind your windows. Thermals, load, network, Docker and top processes."
-  kind: "Desktop widget · Bash"
-  blurb: "Desktop stats that stay behind your windows"
+  tagline: "A rounded, translucent system panel for Sway and wlroots that stays behind your windows. CPU, memory, battery, network, containers and top processes."
+  kind: "Desktop widget · Go"
+  blurb: "System stats panel behind your windows"
   search_icon: "panel"
-  search_desc: "Conky-style desktop stats for Sway and wlroots that stay behind your windows"
-  download_title: "Download Sway Desktop Stats"
-  download_desc: "Install the waybar-based desktop panel from source"
+  search_desc: "Rounded, translucent system-stats panel for Sway and wlroots that stays behind your windows"
+  download_title: "Download swaystat"
+  download_desc: "Install swaystat from the Icenux package repository"
   preview:
-    src: "assets/apps/sway-desktop-stats/card.webp"
-    alt: "Sway Desktop Stats panel"
+    src: "assets/apps/swaystat/card.webp"
+    alt: "swaystat panel"
     width: 514
     height: 289
     portrait: false
