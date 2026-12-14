@@ -23,7 +23,6 @@ THUMBS = {
     'live-m': 'terminal',
     'repo-doctor': 'triage',
     'swaystat': 'widget',
-    'ccc': 'conversations',
     'displays': 'screenshot',
     'sound': 'screenshot',
     'sgc-screensaver': 'screenshot',
@@ -87,7 +86,6 @@ def main():
                 to_webp(os.path.join(dirpath, f), keep)
     for folder, name in THUMBS.items():
         thumb(folder, name)
-    phones_thumb('ccc-android', ['conversations', 'dashboard', 'menu'])
 
 
 if __name__ == '__main__':

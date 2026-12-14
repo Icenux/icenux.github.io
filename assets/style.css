@@ -2309,16 +2309,6 @@ ul, ol {
   background: rgba(147, 197, 253, 0.08);
 }
 
-.app-card__icon--ccc {
-  color: #fdba74;
-  background: rgba(251, 146, 60, 0.09);
-}
-
-.app-card__icon--ccc-android {
-  color: #86efac;
-  background: rgba(74, 222, 128, 0.09);
-}
-
 .app-card__icon--scrv {
   color: #67e8f9;
   background: rgba(103, 232, 249, 0.08);
@@ -2451,16 +2441,6 @@ ul, ol {
 .app-tag__icon--sway {
   color: #93c5fd;
   background: rgba(147, 197, 253, 0.1);
-}
-
-.app-tag__icon--ccc {
-  color: #fdba74;
-  background: rgba(251, 146, 60, 0.12);
-}
-
-.app-tag__icon--ccc-android {
-  color: #86efac;
-  background: rgba(74, 222, 128, 0.12);
 }
 
 .app-tag__icon--scrv {
@@ -3128,16 +3108,6 @@ ul, ol {
 .next-app__icon--doctor {
   color: #f0abfc;
   background: rgba(232, 121, 249, 0.1);
-}
-
-.next-app__icon--ccc {
-  color: #fdba74;
-  background: rgba(251, 146, 60, 0.09);
-}
-
-.next-app__icon--ccc-android {
-  color: #86efac;
-  background: rgba(74, 222, 128, 0.09);
 }
 
 .next-app__icon--scrv {
