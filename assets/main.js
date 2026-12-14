@@ -279,7 +279,7 @@
       empty.innerHTML =
         "<strong>Nothing found for “" +
         escapeHtml(query.trim()) +
-        "”</strong><span>Try “repo-doctor”, “downloads” or “ccc”.</span>";
+        "”</strong><span>Try “repo-doctor”, “downloads” or “swaystat”.</span>";
       searchResults.appendChild(empty);
       return;
     }
