@@ -35,9 +35,9 @@ next: [live-m, swaystat]
                 <span class="shot-frame__title">repo-doctor</span>
                 <span class="shot-frame__badge">{{ app.version }}</span>
               </div>
-              <img src="/assets/apps/repo-doctor/triage.webp" alt="repo-doctor triage screen with repositories grouped into critical, watch, no pulse and healthy bands" width="1600" height="992">
+              <img src="/assets/apps/repo-doctor/triage.webp" alt="repo-doctor Dashboard: repositories grouped into HIGH, MED, LOW and no-findings bands with score, git state, visibility and the next step" width="1600" height="987">
             </div>
-            <figcaption>Triage first: every repo in a band, with a score, pulse and forge status.</figcaption>
+            <figcaption>Dashboard first: every repo in a band, with a score, git state and the next step.</figcaption>
           </figure>
         </div>
       </div>
@@ -58,7 +58,7 @@ next: [live-m, swaystat]
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><rect x="7" y="11" width="3" height="5"/><rect x="12" y="8" width="3" height="8"/><rect x="17" y="5" width="3" height="11"/></svg>
             </span>
             <h3>Triage, not a list</h3>
-            <p>Repositories land in four bands — CRITICAL, WATCH, NO PULSE and HEALTHY — with a 0–100 score, commit pulse, git state and forge visibility.</p>
+            <p>Repositories land in bands by their most serious finding — HIGH, MED, LOW and NO FINDINGS — with a 0–100 score, git state, visibility, recent activity and the next step to take.</p>
           </article>
                     <article class="feature reveal">
             <span class="feature__icon">
@@ -133,20 +133,20 @@ next: [live-m, swaystat]
         <p class="shots-note reveal">The screenshots show the Czech interface. repo-doctor also runs in English — set <code>language = "en"</code> in the config or start it with <code>--lang en</code>.</p>
         <div class="shots">
                     <figure class="shot reveal">
-            <img src="/assets/apps/repo-doctor/triage.webp" alt="repo-doctor triage screen with repository bands and scores" width="1600" height="992" loading="lazy">
-            <figcaption>Triage — every repo sorted into a band with a score and pulse.</figcaption>
+            <img src="/assets/apps/repo-doctor/triage.webp" alt="repo-doctor Dashboard with repository bands, scores and a preview of the selected repo" width="1600" height="987" loading="lazy">
+            <figcaption>Dashboard — every repo in a band, with a score, the next step and a preview of why.</figcaption>
           </figure>
                     <figure class="shot reveal">
-            <img src="/assets/apps/repo-doctor/repo-card.webp" alt="repo-doctor repository card with diagnosis, explanation and manual fix steps" width="1600" height="992" loading="lazy">
-            <figcaption>Repo card — the full diagnosis, plus manual repair steps.</figcaption>
+            <img src="/assets/apps/repo-doctor/repo-card.webp" alt="repo-doctor repository card: findings grouped by what to do with them, and the diagnosis of the selected finding" width="1600" height="987" loading="lazy">
+            <figcaption>Repo card — findings grouped by what to do, with the full diagnosis and what is left to you.</figcaption>
           </figure>
                     <figure class="shot reveal">
-            <img src="/assets/apps/repo-doctor/treatment.webp" alt="repo-doctor treatment screen with a coloured diff and selectable fixes" width="1600" height="992" loading="lazy">
-            <figcaption>Treatment — a coloured diff, checkboxes and a confirmation dialog.</figcaption>
+            <img src="/assets/apps/repo-doctor/treatment.webp" alt="repo-doctor treatment screen with selectable fixes, a coloured diff and a summary of the fix branch" width="1600" height="987" loading="lazy">
+            <figcaption>Treatment — selectable fixes, a coloured diff and what will happen, all in a new branch.</figcaption>
           </figure>
                     <figure class="shot reveal">
-            <img src="/assets/apps/repo-doctor/publish.webp" alt="repo-doctor publishing page with the push, pull request, CI and merge steps" width="1600" height="992" loading="lazy">
-            <figcaption>Publish — push, PR, CI status and merge, each as its own step.</figcaption>
+            <img src="/assets/apps/repo-doctor/publish.webp" alt="repo-doctor publishing page with push, PR, CI, merge and sync steps and the CI checks" width="1600" height="987" loading="lazy">
+            <figcaption>Publish — push, PR, CI, merge and sync, each as its own step, with the next one explained.</figcaption>
           </figure>
         </div>
       </div>
