@@ -143,7 +143,7 @@ next: [hand-written-icons, wpview]
               <a class="btn btn--primary" href="https://github.com/{{ app.repo }}/archive/{{ app.tag }}.zip" download>Download source ZIP <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
               <a class="btn btn--ghost" href="https://github.com/{{ app.repo }}/releases/latest" target="_blank" rel="noopener">Releases ↗</a>
             </div>
-            <p class="download-note">The system package is <code>fonts-hand-written</code>, version {{ app.version }}, for Debian, Ubuntu, Mint and Arch.</p>
+            <p class="download-note">The system package is <code>hand-written-fonts</code>, version {{ app.version }}, for Debian, Ubuntu, Mint and Arch.</p>
           </div>
           <div class="install-card">
             <div class="install-card__head">
@@ -179,7 +179,7 @@ body { font-family: "HandWritten", cursive; }</code></pre>
           </div>
         </div>
 
-{% include apt-install.html slug="hand-written-font" pkg="fonts-hand-written" note="The fonts then appear as <strong>HandWritten</strong> and <strong>HandWritten Underline</strong> in every app." %}
+{% include apt-install.html slug="hand-written-font" pkg="hand-written-fonts" note="The fonts then appear as <strong>HandWritten</strong> and <strong>HandWritten Underline</strong> in every app." %}
 
         <div class="spec-grid reveal">
           <div class="spec"><span>Latest release</span><strong>{{ app.version }}</strong><small>{{ app.released }}</small></div>
