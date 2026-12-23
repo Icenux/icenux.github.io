@@ -24,4 +24,3 @@ sudo apt update && sudo apt install {{ include.pkg }}{% if include.after %}
           {% include verify-rows.html slug=include.slug %}
           {%- endif %}
         </div>
-

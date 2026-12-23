@@ -59,6 +59,10 @@ bundle exec jekyll serve
 
 Then open <http://localhost:4000>. `bundle exec htmlproofer ./_site --disable-external --no-enforce-https` checks the built site (the same check runs in CI).
 
+`Gemfile.lock` pins the gem versions for the local preview; Dependabot proposes updates.
+
+Before the first commit run `pre-commit install`: it adds the checks from `.pre-commit-config.yaml` (secrets, YAML, whitespace) to every commit and push.
+
 ## Deployment
 
 In the repository settings set **Pages → Source** to **GitHub Actions**. `.github/workflows/pages.yml` then builds with `actions/jekyll-build-pages` (the same gems as classic GitHub Pages), checks internal links and images, and deploys on every push to `main`, daily and on demand. Pull requests are built and checked but not deployed.
