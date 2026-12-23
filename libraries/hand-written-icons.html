@@ -132,6 +132,28 @@ next: [wpview, sound]
       </div>
     </section>
 
+    <section class="app-section app-section--why">
+      <div class="container">
+        <div class="why-panel reveal">
+          <div>
+            <span class="kicker">Where it works</span>
+            <h2>Beyond web and Linux<span class="dot-end">.</span></h2>
+          </div>
+          <div class="why-panel__body">
+            <p>The set is made and tested for the web and the Linux desktop. The files are plain SVG, so you can use them elsewhere too. Only the desktop theme as a whole needs Linux.</p>
+            <ul class="check-list check-list--two">
+              <li>Websites in any browser, on any system</li>
+              <li>Web-based apps such as Electron and Tauri</li>
+              <li>Figma, Inkscape, Illustrator and documents that accept SVG</li>
+              <li>Android and iOS after converting the SVG files (not tested here)</li>
+              <li>Windows and macOS: single SVG files, not an installable theme</li>
+              <li>CSS variables work on the web; elsewhere recolour the file</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="app-section" id="download">
       <div class="container">
         <div class="download-panel reveal">
@@ -147,7 +169,7 @@ next: [wpview, sound]
           </div>
           <div class="install-card">
             <div class="install-card__head">
-              <span>npm · Bun</span>
+              <span>npm</span>
               <button class="copy-btn" type="button" data-copy="npm install hand-written-icons" aria-label="Copy command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
             </div>
             <pre><code>npm install hand-written-icons</code></pre>
@@ -157,6 +179,14 @@ next: [wpview, sound]
 
         <div class="install-list reveal">
           <h3 class="install-list__title">Use the UI icons</h3>
+          <div class="install-row">
+            <div class="install-row__head">
+              <span>Bun</span>
+              <button class="copy-btn" type="button" data-copy="bun add hand-written-icons" aria-label="Copy command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
+            </div>
+            <pre><code>bun add hand-written-icons</code></pre>
+            <p class="install-row__note">The same package as on npm. It works with Bun as a package manager, runtime and bundler.</p>
+          </div>
           <div class="install-row">
             <div class="install-row__head">
               <span>JavaScript</span>
