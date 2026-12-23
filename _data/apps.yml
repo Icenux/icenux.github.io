@@ -44,7 +44,7 @@
   download_desc: "Install repo-doctor as a deb, rpm, tarball or from AUR"
   preview:
     src: "assets/apps/repo-doctor/card.webp"
-    alt: "repo-doctor triage screen"
+    alt: "repo-doctor Dashboard"
     width: 720
     height: 405
     portrait: false
