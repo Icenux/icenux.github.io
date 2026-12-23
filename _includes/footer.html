@@ -12,9 +12,17 @@
           <div>
             <h3>Apps</h3>
             <a href="/apps/">All apps</a>
-            {% assign apps = site.data.apps | where_exp: "a", "a.section != 'library'" -%}
+            {% assign apps = site.data.apps | where_exp: "a", "a.section == nil" -%}
             {% for app in apps -%}
             <a href="{{ app.url }}">{{ app.name }}</a>
+            {% endfor -%}
+          </div>
+          <div>
+            <h3>Tools</h3>
+            <a href="/tools/">All tools</a>
+            {% assign tools = site.data.apps | where: "section", "tool" -%}
+            {% for tool in tools -%}
+            <a href="{{ tool.url }}">{{ tool.name }}</a>
             {% endfor -%}
           </div>
           <div>

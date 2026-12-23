@@ -1,4 +1,4 @@
-# One entry per app or library (`section: "library"` puts it on /libraries/ instead of /apps/). Cards, footer links, "Keep exploring" and site search are generated from this file.
+# One entry per app, tool or library (`section: "tool"` puts it on /tools/, `section: "library"` on /libraries/, no `section` on /apps/). Cards, footer links, "Keep exploring" and site search are generated from this file.
 # `version` and `released` are refreshed by scripts/update-versions.py during every site build.
 
 - slug: "live-m"
@@ -75,7 +75,8 @@
 
 - slug: "scrv"
   name: "scrv"
-  url: "/apps/scrv/"
+  url: "/tools/scrv/"
+  section: "tool"
   repo: "Icenux/scrv"
   version: "1.5.0"
   released: "November 2026"
@@ -98,7 +99,8 @@
 
 - slug: "displays"
   name: "displays"
-  url: "/apps/displays/"
+  url: "/tools/displays/"
+  section: "tool"
   repo: "Icenux/displays"
   version: "1.0.0"
   released: "November 2026"
@@ -124,7 +126,8 @@
 
 - slug: "sound"
   name: "sound"
-  url: "/apps/sound/"
+  url: "/tools/sound/"
+  section: "tool"
   repo: "Icenux/sound"
   version: "0.0.1"
   released: "November 2026"
@@ -150,7 +153,8 @@
 
 - slug: "sgc-screensaver"
   name: "SGC Screensaver"
-  url: "/apps/sgc-screensaver/"
+  url: "/tools/sgc-screensaver/"
+  section: "tool"
   repo: "Icenux/arch_SGC_screensaver"
   version: "1.1.0"
   released: "November 2026"
