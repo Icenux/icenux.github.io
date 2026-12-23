@@ -2801,6 +2801,51 @@ ul, ol {
   box-shadow: 0 40px 100px -40px rgba(139, 92, 246, 0.6);
 }
 
+/* Phones: a screenshot fitted whole into a small screen stays tiny. It fills the
+   longer side instead and pans with a finger along the other. A tap still closes it.
+   main.js sets --shot-w and --shot-h so it never grows past its real size. */
+@media (orientation: portrait) and (max-width: 720px) {
+  .lightbox {
+    padding: 0;
+    overflow-x: auto;
+  }
+
+  .lightbox[open] {
+    justify-content: flex-start;
+  }
+
+  .lightbox__img {
+    flex: none;
+    height: 100%;
+    max-width: none;
+    max-height: var(--shot-h, none);
+    margin: auto;
+    border-width: 0;
+    border-radius: 0;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 540px) {
+  .lightbox {
+    padding: 0;
+    overflow-y: auto;
+  }
+
+  .lightbox[open] {
+    align-items: flex-start;
+  }
+
+  .lightbox__img {
+    flex: none;
+    width: 100%;
+    max-width: var(--shot-w, none);
+    max-height: none;
+    margin: auto;
+    border-width: 0;
+    border-radius: 0;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .lightbox[open] .lightbox__img {
     animation: lightbox-in 0.22s var(--ease);

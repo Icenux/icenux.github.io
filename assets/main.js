@@ -173,6 +173,10 @@
       lightboxTrigger = img;
       lightboxImg.src = img.currentSrc || img.src;
       lightboxImg.alt = img.alt;
+      if (img.naturalWidth) {
+        lightboxImg.style.setProperty("--shot-w", img.naturalWidth + "px");
+        lightboxImg.style.setProperty("--shot-h", img.naturalHeight + "px");
+      }
       doc.body.classList.add("is-locked");
       lightbox.showModal();
       lightbox.focus();
@@ -190,6 +194,8 @@
     });
 
     lightbox.addEventListener("close", function () {
+      lightbox.scrollTop = 0;
+      lightbox.scrollLeft = 0;
       doc.body.classList.remove("is-locked");
       if (lightboxTrigger) lightboxTrigger.focus({ preventScroll: true });
       lightboxTrigger = null;
