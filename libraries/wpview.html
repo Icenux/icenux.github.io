@@ -156,7 +156,7 @@ import '@icenux/wpview/style.css';
   items={items}
   index={index}
   itemState={state}
-  capabilities={{ rate: true, rotate: true, crop: true }}
+  capabilities={% raw %}{{ rate: true, rotate: true, crop: true }}{% endraw %}
   onIndexChange={setIndex}
   onRate={(id, value) => api.rate(id, value)}
   onClose={() => setOpen(false)}
@@ -169,7 +169,7 @@ import '@icenux/wpview/style.css';
   items={items}
   index={index}
   itemState={state}
-  capabilities={{ rate: true, rotate: true, crop: true }}
+  capabilities={% raw %}{{ rate: true, rotate: true, crop: true }}{% endraw %}
   onIndexChange={setIndex}
   onRate={(id, value) =&gt; api.rate(id, value)}
   onClose={() =&gt; setOpen(false)}
