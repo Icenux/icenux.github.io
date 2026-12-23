@@ -4,4 +4,11 @@ _site/
 .sass-cache/
 .bundle/
 vendor/
-Gemfile.lock
+
+# Local secrets
+.env
+.env.*
+
+# Python (scripts/)
+__pycache__/
+.venv/

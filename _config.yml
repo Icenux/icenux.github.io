@@ -13,6 +13,8 @@ plugins:
 
 exclude:
   - README.md
+  - SECURITY.md
+  - LICENSE
   - Gemfile
   - Gemfile.lock
   - scripts
