@@ -3416,6 +3416,11 @@ ul, ol {
 .app-tag__icon--wpview { color: #a5b4fc; background: rgba(165, 180, 252, 0.1); }
 .next-app__icon--wpview { color: #a5b4fc; background: rgba(165, 180, 252, 0.09); }
 
+/* wpview-android */
+.app-card__icon--wpview-android { color: #86efac; background: rgba(134, 239, 172, 0.08); }
+.app-tag__icon--wpview-android { color: #86efac; background: rgba(134, 239, 172, 0.1); }
+.next-app__icon--wpview-android { color: #86efac; background: rgba(134, 239, 172, 0.09); }
+
 /* hand-written-icons */
 .app-card__icon--handwritten { color: #4ade80; background: rgba(74, 222, 128, 0.08); }
 .app-tag__icon--handwritten { color: #4ade80; background: rgba(74, 222, 128, 0.1); }

@@ -1,0 +1,256 @@
+---
+title: "wpview for Android — a photo and video viewer for Jetpack Compose | Icenux"
+description: "A touch-first photo and video viewer and editor for Android, built with Jetpack Compose: zoom, video, crop, filters, drawing, slideshow. No networking — your app owns the policy."
+permalink: /libraries/wpview-android/
+nav: libraries
+og_type: article
+app: wpview-android
+next: [wpview, hand-written-icons]
+---
+{% assign app = site.data.apps | where: "slug", page.app | first %}
+    <section class="app-hero">
+      <div class="container">
+        <a class="back-link" href="/libraries/">← All libraries</a>
+        <div class="app-hero__inner">
+          <div class="app-hero__copy">
+            <span class="app-tag"><span class="app-tag__icon app-tag__icon--wpview-android"><svg viewBox="0 0 24 24" aria-hidden="true">{{ app.icon_svg }}</svg></span>Photo and video viewer</span>
+            <h1>wpview for Android<span class="dot-end">.</span></h1>
+            <p class="lede">The same viewer as on the web, written natively for Jetpack Compose.</p>
+            <p class="app-hero__text">A library you add to your own Android app. It shows and edits photos and videos and reports what the user did — rate, edit, delete, share. Your app decides what happens next.</p>
+            <div class="app-hero__actions">
+              <a class="btn btn--primary" href="#download">Add to your app <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn--ghost" href="https://github.com/{{ app.repo }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor"/></svg> GitHub</a>
+            </div>
+            <ul class="app-facts">
+              <li><span>Version</span><strong>{{ app.version }}</strong></li>
+              <li><span>Android</span><strong>13 or newer</strong></li>
+              <li><span>Written in</span><strong>Kotlin</strong></li>
+              <li><span>License</span><strong>Noncommercial</strong></li>
+            </ul>
+          </div>
+          <figure class="app-hero__shot">
+            <div class="shot-frame shot-frame--terminal">
+              <div class="shot-frame__bar">
+                <span class="shot-frame__dots"><i></i><i></i><i></i></span>
+                <span class="shot-frame__title">wpview for Android</span>
+                <span class="shot-frame__badge">{{ app.version }}</span>
+              </div>
+              <img src="/assets/apps/wpview-android/phones.webp" alt="Three phone screens: a photo with tags and the action bar, the editor with filters, and a video with playback controls" width="1280" height="720">
+            </div>
+            <figcaption>Viewer, editor and video controls, shown over plain test images.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-section">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="kicker">What it does</span>
+            <h2>Photos and videos.<br>One composable<span class="dot-end">.</span></h2>
+          </div>
+          <p>A full-screen viewer you place over your gallery, with a clear contract between the two.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10"/><path d="M8 7a4 4 0 1 1 8 0"/><rect x="9" y="9" width="6" height="12" rx="2"/></svg>
+            </span>
+            <h3>Touch first</h3>
+            <p>Swipe between items, swipe down to close, swipe up for details, pinch or double-tap to zoom. Animated GIFs play.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <h3>Video included</h3>
+            <p>Media3 ExoPlayer with its own controls: seek, speed, repeat, brightness and volume gestures, saving a frame, picture-in-picture.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v15h15M3 6h15v15"/></svg>
+            </span>
+            <h3>A real editor</h3>
+            <p>Crop with aspect ratios, straighten, rotate, mirror, filters, adjustments and freehand drawing, with undo and redo.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg>
+            </span>
+            <h3>Rate, favorite, tag</h3>
+            <p>Rating, favorite, color label, tags and face boxes. Changes show at once and your app has the final word.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>
+            </span>
+            <h3>Slideshow and windows</h3>
+            <p>Fade, slide, zoom, flip or blur transitions. Hand it a window of your gallery and it asks for more at the edge.</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v5c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3>No networking</h3>
+            <p>No permission logic and no uploads. Photos come through your own Coil <code>ImageLoader</code>, so cache and sign-in stay yours.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-section app-section--why">
+      <div class="container">
+        <div class="why-panel reveal">
+          <div>
+            <span class="kicker">The contract</span>
+            <h2>You own the policy<span class="dot-end">.</span></h2>
+          </div>
+          <div class="why-panel__body">
+            <p>An action appears only when you pass both its capability and its callback. The viewer never deletes, uploads or shares anything itself, and an edit arrives as a new file that belongs to your app.</p>
+            <ul class="check-list check-list--two">
+              <li>State in <code>wpviewState</code>, events in <code>wpviewCallbacks</code></li>
+              <li>JPEG edits keep the EXIF data; animated GIFs stay animated</li>
+              <li>English and Czech texts, every text replaceable</li>
+              <li>TalkBack labels and keyboard shortcuts</li>
+              <li>Your own <code>MediaSource.Factory</code> for video</li>
+              <li>A sample app with mock media in the repository</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-section" id="download">
+      <div class="container">
+        <div class="download-panel reveal">
+          <div class="download-panel__copy">
+            <span class="kicker">Install</span>
+            <h2>Add it to your app<span class="dot-end">.</span></h2>
+            <p>The library is built by JitPack from the release tag. Add the JitPack repository to your project, then this one dependency.</p>
+            <div class="download-actions">
+              <a class="btn btn--primary" href="https://github.com/{{ app.repo }}#usage" target="_blank" rel="noopener">Read the guide ↗</a>
+              <a class="btn btn--ghost" href="https://github.com/{{ app.repo }}/releases/latest" target="_blank" rel="noopener">Releases ↗</a>
+            </div>
+            <p class="download-note">Needs minSdk 33, Jetpack Compose and Coil 3. Release <code>{{ app.tag }}</code>.</p>
+          </div>
+          <div class="install-card">
+            <div class="install-card__head">
+              <span>build.gradle.kts</span>
+              <button class="copy-btn" type="button" data-copy="implementation(&quot;com.github.Icenux:wpview-android:{{ app.tag }}&quot;)" aria-label="Copy code"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
+            </div>
+            <pre><code>implementation("com.github.Icenux:wpview-android:{{ app.tag }}")</code></pre>
+            <p class="install-card__foot">Goes into <code>dependencies</code> of your app module.</p>
+          </div>
+        </div>
+
+        <div class="install-list reveal">
+          <h3 class="install-list__title">Set it up</h3>
+          <div class="install-row">
+            <div class="install-row__head">
+              <span>settings.gradle.kts</span>
+              <button class="copy-btn" type="button" data-copy="dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven(&quot;https://jitpack.io&quot;) {
+            content { includeGroup(&quot;com.github.Icenux&quot;) }
+        }
+    }
+}" aria-label="Copy code"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
+            </div>
+            <pre><code>dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven("https://jitpack.io") {
+            content { includeGroup("com.github.Icenux") }
+        }
+    }
+}</code></pre>
+            <p class="install-row__note">JitPack is used only for the <code>com.github.Icenux</code> group.</p>
+          </div>
+          <div class="install-row">
+            <div class="install-row__head">
+              <span>Kotlin</span>
+              <button class="copy-btn" type="button" data-copy="var index by rememberSaveable { mutableIntStateOf(0) }
+
+wpview(
+    state = wpviewState(
+        items = items,
+        index = index,
+        itemState = itemState,
+        capabilities = Capabilities(rate = true, share = true),
+    ),
+    callbacks = wpviewCallbacks(
+        onIndexChange = { index = it },
+        onClose = { finish() },
+        onRate = { id, value -> /* store it, then update itemState */ },
+        onShare = { id -> /* share the file */ },
+    ),
+    imageLoader = imageLoader,
+)" aria-label="Copy code"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
+            </div>
+            <pre><code>var index by rememberSaveable { mutableIntStateOf(0) }
+
+wpview(
+    state = wpviewState(
+        items = items,
+        index = index,
+        itemState = itemState,
+        capabilities = Capabilities(rate = true, share = true),
+    ),
+    callbacks = wpviewCallbacks(
+        onIndexChange = { index = it },
+        onClose = { finish() },
+        onRate = { id, value -&gt; /* store it, then update itemState */ },
+        onShare = { id -&gt; /* share the file */ },
+    ),
+    imageLoader = imageLoader,
+)</code></pre>
+            <p class="install-row__note">The full list of callbacks and capabilities is in the <a href="https://github.com/{{ app.repo }}#api-overview" target="_blank" rel="noopener">API overview</a>.</p>
+          </div>
+        </div>
+
+        <div class="spec-grid reveal">
+          <div class="spec"><span>Latest release</span><strong>{{ app.version }}</strong><small>{{ app.released }}</small></div>
+          <div class="spec"><span>Android</span><strong>13 or newer</strong><small>minSdk 33</small></div>
+          <div class="spec"><span>Source</span><strong>JitPack</strong><small>AAR with sources</small></div>
+          <div class="spec"><span>License</span><strong>PolyForm</strong><small>Noncommercial 1.0.0</small></div>
+        </div>
+
+        <p class="feedback-note reveal">Found a bug or have an idea? <a href="https://github.com/{{ app.repo }}/issues" target="_blank" rel="noopener">Open an issue on GitHub ↗</a></p>
+      </div>
+    </section>
+
+    <section class="app-section">
+      <div class="container">
+        <div class="why-panel reveal">
+          <div>
+            <span class="kicker">Good to know</span>
+            <h2>Known limits<span class="dot-end">.</span></h2>
+          </div>
+          <div class="why-panel__body">
+            <ul class="check-list check-list--two">
+              <li>First release ({{ app.version }}), the API may still change</li>
+              <li>Commercial use is not allowed by the license</li>
+              <li>Android 12 and older are not supported</li>
+              <li>Large photos are edited on a reduced preview</li>
+              <li>The info and share screens are yours: the viewer only calls back</li>
+              <li>Picture-in-picture needs support in your activity</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-section app-section--next">
+      <div class="container">
+        <div class="app-next reveal">
+          <span class="kicker">Keep exploring</span>
+          <div class="app-next__grid">
+          {% include next-apps.html %}
+          </div>
+        </div>
+      </div>
+    </section>
