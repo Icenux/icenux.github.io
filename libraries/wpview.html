@@ -5,7 +5,7 @@ permalink: /libraries/wpview/
 nav: libraries
 og_type: article
 app: wpview
-next: [scrv, swaystat]
+next: [wpview-android, hand-written-icons]
 ---
 {% assign app = site.data.apps | where: "slug", page.app | first %}
     <section class="app-hero">
@@ -127,20 +127,20 @@ next: [scrv, swaystat]
           <div class="download-panel__copy">
             <span class="kicker">Install</span>
             <h2>Install wpview<span class="dot-end">.</span></h2>
-            <p>wpview is not on npm yet. Add it straight from GitHub; the command is pinned to one commit, and the package builds itself on install.</p>
+            <p>The package is on npm as <a href="https://www.npmjs.com/package/icenux-wpview" target="_blank" rel="noopener"><code>icenux-wpview</code></a>; the name <code>wpview</code> is not available there.</p>
             <div class="download-actions">
               <a class="btn btn--primary" href="https://github.com/{{ app.repo }}/archive/{{ app.tag }}.zip" download>Download source ZIP <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
               <a class="btn btn--ghost" href="https://github.com/{{ app.repo }}" target="_blank" rel="noopener">Repository ↗</a>
             </div>
-            <p class="download-note">Needs React 18 or 19 and Node.js with npm. Release <code>{{ app.tag }}</code>.</p>
+            <p class="download-note">Needs React 18 or 19. Bun, pnpm and Yarn work too. Release <code>{{ app.tag }}</code>.</p>
           </div>
           <div class="install-card">
             <div class="install-card__head">
               <span>npm</span>
-              <button class="copy-btn" type="button" data-copy="npm install github:{{ app.repo }}#{{ app.tag }}" aria-label="Copy command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
+              <button class="copy-btn" type="button" data-copy="npm install icenux-wpview" aria-label="Copy command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
             </div>
-            <pre><code>npm install github:{{ app.repo }}#{{ app.tag }}</code></pre>
-            <p class="install-card__foot">Then import the component and <code>@icenux/wpview/style.css</code>.</p>
+            <pre><code>npm install icenux-wpview</code></pre>
+            <p class="install-card__foot">Then import the component and <code>icenux-wpview/style.css</code>.</p>
           </div>
         </div>
 
@@ -149,8 +149,8 @@ next: [scrv, swaystat]
           <div class="install-row">
             <div class="install-row__head">
               <span>React</span>
-              <button class="copy-btn" type="button" data-copy="import { WpView } from '@icenux/wpview';
-import '@icenux/wpview/style.css';
+              <button class="copy-btn" type="button" data-copy="import { WpView } from 'icenux-wpview';
+import 'icenux-wpview/style.css';
 
 <WpView
   items={items}
@@ -162,8 +162,8 @@ import '@icenux/wpview/style.css';
   onClose={() => setOpen(false)}
 />" aria-label="Copy command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copy</span></button>
             </div>
-            <pre><code>import { WpView } from '@icenux/wpview';
-import '@icenux/wpview/style.css';
+            <pre><code>import { WpView } from 'icenux-wpview';
+import 'icenux-wpview/style.css';
 
 &lt;WpView
   items={items}
@@ -182,7 +182,7 @@ import '@icenux/wpview/style.css';
           <div class="spec"><span>Version</span><strong>{{ app.version }}</strong><small>{{ app.released }}</small></div>
           <div class="spec"><span>Framework</span><strong>React 18 or 19</strong><small>react and react-dom as peers</small></div>
           <div class="spec"><span>Output</span><strong>ESM</strong><small>With type declarations</small></div>
-          <div class="spec"><span>Source</span><strong>GitHub</strong><small>Not on npm yet</small></div>
+          <div class="spec"><span>Source</span><strong>npm</strong><small>icenux-wpview</small></div>
         </div>
 
         <p class="feedback-note reveal">Found a bug or have an idea? <a href="https://github.com/{{ app.repo }}/issues" target="_blank" rel="noopener">Open an issue on GitHub ↗</a></p>
@@ -202,8 +202,8 @@ import '@icenux/wpview/style.css';
               <li>GIFs keep at most 256 colors per frame and 1-bit transparency</li>
               <li>There is no 1:1 pixel view; zoom is pinch or double-tap</li>
               <li>The info panel is yours: wpview only emits <code>onInfoOpen</code></li>
-              <li>Early version (0.1.0), the contract may still change</li>
-              <li>No release or license file in the repository yet</li>
+              <li>Early version ({{ app.version }}), the contract may still change</li>
+              <li>License: MIT up to version 0.2.0, PolyForm Noncommercial 1.0.0 in every later one</li>
             </ul>
           </div>
         </div>

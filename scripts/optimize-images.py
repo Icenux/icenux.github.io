@@ -27,6 +27,7 @@ THUMBS = {
     'sound': 'screenshot',
     'sgc-screensaver': 'screenshot',
     'wpview': 'viewer',
+    'wpview-android': 'phones',
     'hand-written-icons': 'ui',
 }
 
