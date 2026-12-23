@@ -46,7 +46,7 @@ nav: home
 <span class="c-fn">sudo apt</span> install <span class="c-var">repo-doctor</span>
 <span class="c-cursor"></span></code></pre>
               <div class="window__pills">
-                <span class="chip chip--green">● {{ site.data.apps | where_exp: "a", "a.section != 'library'" | size }} apps</span>
+                <span class="chip chip--green">● {{ site.data.apps | where_exp: "a", "a.section == nil" | size }} apps · {{ site.data.apps | where: "section", "tool" | size }} tools</span>
                 <span class="chip">Debian · Ubuntu · Mint</span>
                 <span class="chip">Signed</span>
               </div>
@@ -118,6 +118,9 @@ nav: home
 
         <div class="home__links reveal">
           <a class="link-arrow" href="/apps/">Browse the apps
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="link-arrow" href="/tools/">Browse the tools
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
           <a class="link-arrow" href="https://github.com/Icenux" target="_blank" rel="noopener">Source on GitHub

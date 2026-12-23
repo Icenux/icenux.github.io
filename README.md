@@ -13,6 +13,8 @@ _data/nav.yml          main menu
 index.html             home            →  /
 apps/index.html        app lineup      →  /apps/
 apps/<slug>.html       app profiles    →  /apps/<slug>/
+tools/index.html       tool lineup     →  /tools/
+tools/<slug>.html      tool profiles   →  /tools/<slug>/
 libraries/index.html   library lineup  →  /libraries/
 libraries/<slug>.html  library profiles →  /libraries/<slug>/
 404.html               not-found page
@@ -26,9 +28,11 @@ Menu, footer, cards and site search are generated, so changing the menu or an ap
 ## Adding an app
 
 1. Add an entry to `_data/apps.yml` (copy an existing one). Put screenshots in `assets/apps/<slug>/`.
-2. Create `apps/<slug>.html` (a library: add `section: "library"` to the data entry and create `libraries/<slug>.html` with `permalink: /libraries/<slug>/`, `nav: libraries`) — copy a similar profile and change the front matter (`app: <slug>`, `next: [slug, slug]` for the "Keep exploring" links).
+2. Create `apps/<slug>.html` (a tool — a script or small utility: add `section: "tool"` to the data entry and create `tools/<slug>.html` with `permalink: /tools/<slug>/`, `nav: tools`; a library: add `section: "library"` to the data entry and create `libraries/<slug>.html` with `permalink: /libraries/<slug>/`, `nav: libraries`) — copy a similar profile and change the front matter (`app: <slug>`, `next: [slug, slug]` for the "Keep exploring" links).
 
-The card on `/apps/`, the footer link, the search entries and the version fields all follow from the data file.
+The card on `/apps/` (or `/tools/`, `/libraries/`), the footer link, the search entries and the version fields all follow from the data file.
+
+Moving a profile to another section changes its URL: keep the old one working with `redirect_from: /apps/<slug>/` in the front matter (plugin `jekyll-redirect-from`).
 
 ## Versions
 

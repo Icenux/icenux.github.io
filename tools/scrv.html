@@ -1,8 +1,9 @@
 ---
 title: "scrv — toggle the screensaver and screen lock on Linux | Icenux"
 description: "scrv is a simple bash script that toggles the screensaver and screen lock on Linux, on X11 and Wayland. Run it once to disable, again to re-enable."
-permalink: /apps/scrv/
-nav: apps
+permalink: /tools/scrv/
+redirect_from: /apps/scrv/
+nav: tools
 og_type: article
 app: scrv
 next: [live-m, displays]
@@ -10,7 +11,7 @@ next: [live-m, displays]
 {% assign app = site.data.apps | where: "slug", page.app | first %}
     <section class="app-hero">
       <div class="container">
-        <a class="back-link" href="/apps/">← All apps</a>
+        <a class="back-link" href="/tools/">← All tools</a>
         <div class="app-hero__inner">
           <div class="app-hero__copy">
             <span class="app-tag"><span class="app-tag__icon app-tag__icon--scrv"><svg viewBox="0 0 24 24" aria-hidden="true">{{ app.icon_svg }}</svg></span>Screensaver toggle</span>

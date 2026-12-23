@@ -1,8 +1,9 @@
 ---
 title: "sound — audio output switcher for PipeWire and PulseAudio | Icenux"
 description: "sound is a terminal UI for switching the default audio output on PipeWire and PulseAudio: it lists every output, switches with a keypress and moves playing streams along."
-permalink: /apps/sound/
-nav: apps
+permalink: /tools/sound/
+redirect_from: /apps/sound/
+nav: tools
 og_type: article
 app: sound
 next: [displays, scrv]
@@ -10,7 +11,7 @@ next: [displays, scrv]
 {% assign app = site.data.apps | where: "slug", page.app | first %}
     <section class="app-hero">
       <div class="container">
-        <a class="back-link" href="/apps/">← All apps</a>
+        <a class="back-link" href="/tools/">← All tools</a>
         <div class="app-hero__inner">
           <div class="app-hero__copy">
             <span class="app-tag"><span class="app-tag__icon app-tag__icon--sound"><svg viewBox="0 0 24 24" aria-hidden="true">{{ app.icon_svg }}</svg></span>Audio tool</span>
