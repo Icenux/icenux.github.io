@@ -1,0 +1,29 @@
+---
+title: "Tools — Icenux"
+description: "Tools by Icenux: scrv, displays, sound and SGC Screensaver — small scripts and terminal utilities for the Linux desktop."
+permalink: /tools/
+nav: tools
+---
+    <section class="page-head">
+      <div class="container">
+        <span class="kicker">Small helpers</span>
+        <h1>One job,<br>done well<span class="dot-end">.</span></h1>
+        <p>Scripts and small terminal utilities for the Linux desktop. Each one does a single thing, installs as a file or two and has a one-page profile with details and a direct download.</p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="apps">
+          {% assign tools = site.data.apps | where: "section", "tool" -%}
+          {% for app in tools -%}
+          {% include app-card.html app=app i=forloop.index0 %}
+          {% endfor -%}
+        </div>
+
+        <div class="apps__note reveal">
+          <span class="apps__note-icon">✦</span>
+          <p><strong>Open source, maintained in the open.</strong> Every tool links to its source, release notes and a direct download.</p>
+        </div>
+      </div>
+    </section>

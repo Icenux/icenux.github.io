@@ -1,6 +1,6 @@
 ---
 title: "Apps — Icenux"
-description: "Apps by Icenux: Live-M, repo-doctor, swaystat, scrv, displays, sound and SGC Screensaver — small, focused Linux tools."
+description: "Apps by Icenux: Live-M, repo-doctor and swaystat — focused Linux programs you keep open."
 permalink: /apps/
 nav: apps
 ---
@@ -8,14 +8,14 @@ nav: apps
       <div class="container">
         <span class="kicker">The lineup</span>
         <h1>Apps worth<br>opening daily<span class="dot-end">.</span></h1>
-        <p>Small, focused Linux tools built in the Icenux lab. Each one has a one-page profile with details, install instructions and a direct download.</p>
+        <p>Focused Linux programs built in the Icenux lab. Each one has a one-page profile with details, install instructions and a direct download.</p>
       </div>
     </section>
 
     <section class="page-section">
       <div class="container">
         <div class="apps">
-          {% assign apps = site.data.apps | where_exp: "a", "a.section != 'library'" -%}
+          {% assign apps = site.data.apps | where_exp: "a", "a.section == nil" -%}
           {% for app in apps -%}
           {% include app-card.html app=app i=forloop.index0 %}
           {% endfor -%}

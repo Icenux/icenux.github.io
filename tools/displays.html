@@ -1,8 +1,9 @@
 ---
 title: "displays — monitor layout for Sway and Hyprland | Icenux"
 description: "displays is a terminal UI for managing external monitor layout on Sway and Hyprland: extend or mirror, placement, scale and outputs, with a saved layout that survives restarts."
-permalink: /apps/displays/
-nav: apps
+permalink: /tools/displays/
+redirect_from: /apps/displays/
+nav: tools
 og_type: article
 app: displays
 next: [swaystat, scrv]
@@ -10,7 +11,7 @@ next: [swaystat, scrv]
 {% assign app = site.data.apps | where: "slug", page.app | first %}
     <section class="app-hero">
       <div class="container">
-        <a class="back-link" href="/apps/">← All apps</a>
+        <a class="back-link" href="/tools/">← All tools</a>
         <div class="app-hero__inner">
           <div class="app-hero__copy">
             <span class="app-tag"><span class="app-tag__icon app-tag__icon--displays"><svg viewBox="0 0 24 24" aria-hidden="true">{{ app.icon_svg }}</svg></span>Display tool</span>
