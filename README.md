@@ -20,6 +20,8 @@ libraries/<slug>.html  library profiles →  /libraries/<slug>/
 404.html               not-found page
 assets/                style.css, main.js, app screenshots
 scripts/update-versions.py   syncs versions from GitHub releases
+scripts/optimize-images.py   converts screenshots to WebP, makes card thumbnails
+.pr-screenshots/       images for pull request descriptions, not part of the site
 .github/workflows/pages.yml  build, check and deploy
 ```
 
@@ -32,6 +34,10 @@ Menu, footer, cards and site search are generated, so changing the menu or an ap
 
 The card on `/apps/` (or `/tools/`, `/libraries/`), the search entries and the version fields all follow from the data file.
 
+**Screenshots** are WebP. Put the PNG in `assets/apps/<slug>/`, add the app to `THUMBS` in `scripts/optimize-images.py` (which screenshot goes on the card) and run `python3 scripts/optimize-images.py` (needs Pillow). It converts the PNG, deletes it (`--keep` keeps it) and creates `card.webp`. Commit the WebP files.
+
+**Code samples with double braces** (JSX, templates) must be wrapped in `{% raw %}` … `{% endraw %}`, in the visible code and in `data-copy` too. Otherwise Jekyll treats them as its own template and outputs nothing; the build only prints a warning.
+
 Moving a profile to another section changes its URL: keep the old one working with `redirect_from: /apps/<slug>/` in the front matter (plugin `jekyll-redirect-from`).
 
 ## Versions
@@ -40,12 +46,12 @@ Moving a profile to another section changes its URL: keep the old one working wi
 
 ## Fonts
 
-Headings use **Chakra Petch** (600, 700) and text uses **Inter** (400, 500, 600), both under the SIL Open Font License (`assets/fonts/OFL-*.txt`). They are served from this site as subset `woff2` files (Latin and Latin Extended-A) — the pages make no requests to Google or other third parties. The two critical files are preloaded in `_layouts/default.html`, the rest use `font-display: swap`.
+Headings use **Chakra Petch** (600, 700) and text uses **Inter** (400, 500, 600), both under the SIL Open Font License (`assets/fonts/OFL-*.txt`). They are served from this site as subset `woff2` files (Latin and Latin Extended-A) — no request goes to Google Fonts. The two critical files are preloaded in `_layouts/default.html`, the rest use `font-display: swap`.
 
 ## Security
 
 - **Content Security Policy** in `_layouts/default.html` (a `<meta>` tag, because GitHub Pages cannot set headers): scripts only from this site plus the one inline snippet that sets the `js` class (allowed by its hash). The search index is a generated file, `assets/search-index.js`. If you change that inline snippet, recompute its `sha256` in the CSP.
-- **No third-party requests:** fonts, scripts and images are all served from this site.
+- **One third party only:** fonts, images and the site's own scripts are served from this site. The exception is visitor statistics by Umami Cloud: `_layouts/default.html` loads `https://cloud.umami.is/script.js`, and the CSP allows `cloud.umami.is` and `gateway.umami.is` for it. Any other external source has to be added to the CSP, otherwise the browser blocks it.
 - **Downloads are pinned to the release tag** (`tag` in `_data/apps.yml`, refreshed with the version), and single-file downloads show their SHA-256 (`script_path` / `sha256`, computed by `scripts/update-versions.py`). A changed file under an unchanged tag is reported by the script.
 - **Signing key fingerprints** live in `_data/keys.yml`, are shown on the repo-doctor and Live-M pages and are published in the Icenux repository, so they can be compared in two places.
 - **GitHub Actions are pinned to commit SHAs**, and Dependabot (`.github/dependabot.yml`) proposes updates weekly.
@@ -62,6 +68,10 @@ Then open <http://localhost:4000>. `bundle exec htmlproofer ./_site --disable-ex
 `Gemfile.lock` pins the gem versions for the local preview; Dependabot proposes updates.
 
 Before the first commit run `pre-commit install`: it adds the checks from `.pre-commit-config.yaml` (secrets, YAML, whitespace) to every commit and push.
+
+## Contributing changes
+
+`main` is protected: changes go in through a pull request, the `build` check has to pass on an up-to-date branch and every commit must be signed. Force pushes to `main` are blocked. Images for the pull request description go to `.pr-screenshots/`.
 
 ## Deployment
 
