@@ -149,6 +149,72 @@
     });
   });
 
+  /* ---------- Screenshot zoom ---------- */
+
+  // One shared modal: a click or tap on a screenshot opens it, a second one anywhere closes it.
+  // Escape and the system Back gesture close it natively.
+  var lightbox = null;
+  var zoomTargets = doc.querySelectorAll(".shot img, .shot-frame img");
+
+  if (zoomTargets.length && typeof HTMLDialogElement === "function") {
+    var lightboxImg = doc.createElement("img");
+    var lightboxTrigger = null;
+
+    lightbox = doc.createElement("dialog");
+    lightbox.className = "lightbox";
+    lightbox.setAttribute("aria-label", "Enlarged screenshot. Click or press Escape to close.");
+    lightbox.tabIndex = -1;
+    lightboxImg.className = "lightbox__img";
+    lightboxImg.decoding = "async";
+    lightbox.appendChild(lightboxImg);
+    doc.body.appendChild(lightbox);
+
+    var openLightbox = function (img) {
+      lightboxTrigger = img;
+      lightboxImg.src = img.currentSrc || img.src;
+      lightboxImg.alt = img.alt;
+      doc.body.classList.add("is-locked");
+      lightbox.showModal();
+      lightbox.focus();
+    };
+
+    lightbox.addEventListener("click", function () {
+      lightbox.close();
+    });
+
+    lightbox.addEventListener("keydown", function (event) {
+      if ((event.key === "Enter" || event.key === " ") && !event.repeat) {
+        event.preventDefault();
+        lightbox.close();
+      }
+    });
+
+    lightbox.addEventListener("close", function () {
+      doc.body.classList.remove("is-locked");
+      if (lightboxTrigger) lightboxTrigger.focus({ preventScroll: true });
+      lightboxTrigger = null;
+    });
+
+    zoomTargets.forEach(function (img) {
+      img.classList.add("is-zoomable");
+      img.tabIndex = 0;
+      img.setAttribute("role", "button");
+      img.setAttribute("aria-haspopup", "dialog");
+      img.setAttribute("aria-label", img.alt ? "Enlarge screenshot: " + img.alt : "Enlarge screenshot");
+
+      img.addEventListener("click", function () {
+        openLightbox(img);
+      });
+
+      img.addEventListener("keydown", function (event) {
+        if ((event.key === "Enter" || event.key === " ") && !event.repeat) {
+          event.preventDefault();
+          openLightbox(img);
+        }
+      });
+    });
+  }
+
   /* ---------- Footer year ---------- */
 
   var year = doc.getElementById("year");
@@ -460,6 +526,9 @@
       (target.tagName === "INPUT" ||
         target.tagName === "TEXTAREA" ||
         target.isContentEditable);
+
+    // An open screenshot keeps the page behind it inert, so search would open out of reach.
+    if (lightbox && lightbox.open) return;
 
     if ((event.metaKey || event.ctrlKey) && key === "k") {
       event.preventDefault();

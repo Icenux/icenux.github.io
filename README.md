@@ -34,7 +34,7 @@ Menu, footer, cards and site search are generated, so changing the menu or an ap
 
 The card on `/apps/` (or `/tools/`, `/libraries/`), the search entries and the version fields all follow from the data file.
 
-**Screenshots** are WebP. Put the PNG in `assets/apps/<slug>/`, add the app to `THUMBS` in `scripts/optimize-images.py` (which screenshot goes on the card) and run `python3 scripts/optimize-images.py` (needs Pillow). It converts the PNG, deletes it (`--keep` keeps it) and creates `card.webp`. Commit the WebP files.
+**Screenshots** are WebP. Put the PNG in `assets/apps/<slug>/`, add the app to `THUMBS` in `scripts/optimize-images.py` (which screenshot goes on the card) and run `python3 scripts/optimize-images.py` (needs Pillow). It converts the PNG, deletes it (`--keep` keeps it) and creates `card.webp`. Commit the WebP files. Every `.shot img` and `.shot-frame img` on a profile enlarges on click (`assets/main.js`), nothing to add per page.
 
 **Code samples with double braces** (JSX, templates) must be wrapped in `{% raw %}` … `{% endraw %}`, in the visible code and in `data-copy` too. Otherwise Jekyll treats them as its own template and outputs nothing; the build only prints a warning.
 
