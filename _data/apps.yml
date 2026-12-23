@@ -198,7 +198,7 @@
     portrait: false
 
 - slug: "hand-written-icons"
-  name: "HandWritten"
+  name: "HandWritten Icons"
   url: "/libraries/hand-written-icons/"
   section: "library"
   repo: "Icenux/hand-written-icons"
@@ -213,7 +213,7 @@
   blurb: "Hand-drawn icons for the web and the Linux desktop"
   search_icon: "pencil"
   search_desc: "Hand-drawn style SVG icons: 270 UI icons for websites and a 764-icon freedesktop icon theme for GNOME and KDE"
-  download_title: "Install HandWritten"
+  download_title: "Install HandWritten Icons"
   download_desc: "Install the HandWritten icon theme from the Icenux repository, or add the UI icons to your site from GitHub"
   preview:
     src: "assets/apps/hand-written-icons/card.webp"
