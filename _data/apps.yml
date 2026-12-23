@@ -250,3 +250,28 @@
     width: 720
     height: 405
     portrait: false
+
+- slug: "hand-written-font"
+  name: "HandWritten font"
+  url: "/libraries/hand-written-font/"
+  section: "library"
+  repo: "Icenux/hand-written-font"
+  version: "0.0.1"
+  released: "December 2026"
+  tag: "v0.0.1"
+  platform: "Web · Linux"
+  icon: "handwritten-font"
+  icon_svg: "<path d=\"M4 16 9 4l5 12M6 11.5h6\"/><path d=\"M3 20.5c2-1 4 1 6 0s4 1 6 0 4 1 6 0\"/><path d=\"M17 10.5a2.5 2.5 0 1 0 2.5 2.5V8.5\"/>"
+  tagline: "A font family drawn with the same pencil as HandWritten Icons: four faces, two of them underlined, with about 2 000 glyphs for Latin, Cyrillic, Greek and Hebrew."
+  kind: "Font family · TTF, WOFF2"
+  blurb: "A pencil-drawn font for the web and the desktop"
+  search_icon: "pencil"
+  search_desc: "A hand-written style font family: Regular, Bold and two underline faces, about 2 000 glyphs for Latin, Cyrillic, Greek and Hebrew, TTF and WOFF2"
+  download_title: "Install HandWritten font"
+  download_desc: "Install the fonts from the Icenux repository, or download the TTF and WOFF2 files for your site from GitHub"
+  preview:
+    src: "assets/apps/hand-written-font/card.webp"
+    alt: "Lines of green hand-written text on a dark background: the four faces, the alphabet, Czech, Cyrillic and Greek"
+    width: 720
+    height: 405
+    portrait: false

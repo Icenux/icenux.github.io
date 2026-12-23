@@ -29,6 +29,7 @@ THUMBS = {
     'wpview': 'viewer',
     'wpview-android': 'phones',
     'hand-written-icons': 'ui',
+    'hand-written-font': 'specimen',
 }
 
 
