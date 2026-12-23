@@ -14,6 +14,7 @@ plugins:
 exclude:
   - README.md
   - SECURITY.md
+  - CLAUDE.md
   - LICENSE
   - Gemfile
   - Gemfile.lock
