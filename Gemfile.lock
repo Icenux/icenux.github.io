@@ -37,7 +37,7 @@ GEM
       fiber-annotation
       fiber-local (~> 1.1)
       json
-    csv (3.3.8)
+    csv (3.4.0)
     dnsruby (1.74.0)
       base64 (>= 0.2)
       logger (~> 1.6)
